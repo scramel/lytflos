@@ -284,61 +284,124 @@ const name = '⛿ Triadia ⛿';
     </ul>
     <h2 id="naturia">~ Natúria</h2>
     <p>
-      Considerado comúnmente el lugar más hermoso de <span class="style-triadia">Triadia</span> ,
-      aquí se encuentran reunidos tantos náturs como en ningún otro lugar, algo sumamente raro en
-      ellos siendo que generalmente se enojan fácilmente entre sí. Se dice que Natúria es un lugar
-      que debe visitarse antes de pasar a la siguiente vida.
+      En las gélidas tierras del suroeste de
+      <span class="style-triadia">Triadia</span> se encuentra el valle de <span>Natúria</span>, una
+      reserva natural llena de <span class="style-natur">náturs</span> dóciles. Este valle es objeto
+      de estudio debido al inexplicable comportamiento de estas criaturitas, ya que en cualquier
+      otro sitio son sumamente territoriales y agresivas entre sí. Natúria también lo suelen visitar
+      turistas, <span class="style-winged">alados</span> en busca de un compañero
+      <span class="style-natur">nátur</span>, y <span class="style-folia">folia</span> que llevan
+      los pétalos caídos de sus seres queridos fallecidos para despedirse de ellos.
     </p>
     <p>
-      Hay cascadas, lagunas, islas flotantes, y todas sus combinaciones posibles. Quienes llegan
-      pueden llevarse náturs si ocurre que se encariñan entre sí, pero solo bajo supervisión de un
-      guarda que asegure la seguridad de los visitantes y la pureza del sitio.
+      El paisaje, compuesto por radiantes plantas violetas, colinas, lagunas, montañas, cascadas e
+      islas flotantes, se extiende a lo largo de cientos de kilómetros, y contiene diversas
+      formaciones volcánicas, minerales expuestos, extraordinaria flora, bellas cavernas, y otras
+      estructuras naturales que los
+      <span class="style-natur">náturs</span> locales protegen. Solo se permite explorar dicho
+      territorio bajo la supervisión de los guardianes de la localidad, quienes velan por la
+      seguridad y la pureza de <span>Natúria</span>.
     </p>
-    <h2 id="novinsoul">~ Novinsoul</h2>
+    <h2 id="lykofos-island">~ Isla Lykófos</h2>
     <p>
-      Una academia en una isla al sureste de <span class="style-triadia">Triadia</span> dirigida por
-      Delion Keyes. No es raro utilizar islas como espacios de aprendizaje, mas sí lo es para la
-      educación media, por lo que se esperaría que el coste de ingreso fuese bastante alto. Resulta
-      que la mayoría de los gastos los lleva el director desde sus ahorros, por lo que a ese punto,
-      allí se dan clases más por el gusto de darlos que por recibir alguna compensación.
+      En el horizonte del mar frente a Villa Lykófos se puede divisar <span>Isla Lykófos</span>, la
+      cual alguna vez perteneció a la propia villa. Su bosque es más denso que los de la villa, y
+      comparte flora y topografía con esta. Aquí se ubica la <span>Academia Keyes</span>, fundada
+      por los hermanos Keyes: Delion y Gaureth; si bien la institución en sí misma ocupa solo una
+      pequeña fracción del terreno, casi toda la isla está dedicada exclusivamente a fines
+      académicos, ya que los estudiantes necesitan espacios naturales y amplios en los cuales
+      desarrollar sus habilidades.
     </p>
-
+    <p>
+      Para llegar a la isla, los <span class="style-folia">folia</span> viajan en un bote que zarpa
+      diariamente hacia la academia, o pueden aparecer desde una plataforma de transmutación.
+      <span>Isla Lykófos</span> es uno de los pocos puntos de <span>Triadia</span> que no cubre el
+      <span>Expreso Dendrón</span>.
+    </p>
+    <b>Puntos de interés:</b>
+    <ul>
+      <li
+        v-for="name in [
+          'Cafetería',
+          'Gazebo',
+          'Playa',
+          'Dormitorios',
+          'Aulas',
+          'Islas flotantes',
+          'Oficina de tutores',
+          'Bosque prohibido',
+        ].sorten()"
+        :key="name"
+      >
+        {{ name }}
+      </li>
+    </ul>
     <h2 id="glaen-palace">~ Palacio de Glaen</h2>
     <p>
-      Un lugar histórico, conocido por ser donde residieron Nelfal Glaen, su hija Nevhea Glaen, la
-      noble Tani Prigemo, y otros nobles de renombre. Se trata de un conjunto de nubes que fueron
-      moldeadas por alados con el expreso motivo de crear una fortaleza prácticamente imposible de
-      invadir o siquiera alcanzar por otras ramas.
+      Este patrimonio histórico es conocido por haber sido la residencia de la familia Glaen, que
+      reinaba sobre los <span class="style-winged">alados</span> durante la
+      <span>Era de Conquista</span>. El palacio entero ocupa una de las islas flotantes de Ftéryon,
+      y parece más un pequeño parque de diversiones de élite que otra cosa: piscinas, salones de
+      baile, una colección de animales en libertad, y un museo de esculturas y obras de arte,
+      completo con una arquitectura sofisticada de piedra blanca al estilo griego.
     </p>
     <p>
-      A pesar de que Nelfal era entonces el rey de Ftéryon, culturalmente se considera a la hija
-      como quien verdaderamente tomaba las riendas para proteger a su gente. Poco después del fin de
-      la Era de Conquista, tanto Nevhea como Tani desaparecieron y Nelfal fue derrocado de su
-      posición por su propia gente. El palacio fue dejado sin dueño, y en el presente existe como
-      una reliquia del pasado.
-      <span class="spoiler">
-        Los habitantes de Ftéryon esperan la llegada de un Glaen o Prigemo para otorgarles el
-        palacio </span
-      >.
+      Cuando se fundó, este palacio fue un símbolo de riqueza y prosperidad en Ftéryon. Sus espacios
+      estaban abiertos al público y eran disfrutados por todo tipo de ciudadanos, gente de renombre
+      y gente humilde. Durante la guerra, fue un símbolo de dolor y humillación. Los Glaen y los
+      aristócratas elegidos a dedo disfrutaban de las comodidades del palacio, mientras que el resto
+      de la población luchaba o temía por sus vidas. Fue también entonces cuando se incorporó un
+      calabozo dentro del mismo palacio, en el que estuvo presa la princesa Nevhea, hija del Rey
+      Nelfal.
+    </p>
+    <p>
+      En el presente, en honor al valeroso liderazgo de Nevhea tras la caída del rey, los habitantes
+      de Ftéryon esperan el regreso de la princesa, o de quien la rescató, la noble Tani, para
+      devolverles el palacio. A la espera de que llegue ese momento, la alcaldía asegura la
+      conservación del edificio, por lo que este último se encuentra cerrado al público.
     </p>
     <h2 id="carulean-peninsula">~ Península Carúlea</h2>
     <p>
-      Al noreste de Dasódis se encuentra una península el cual comprende un atolón que contiene la
-      pequeña isla. Una inusual cantidad de criaturas, flora, y árboles de tamaños colosales reside
-      allí. Una iniciativa para plantar un segundo árbol astronómico en el lugar es considerada,
-      pero la poca población junto a la naturaleza salvaje de la zona retienen tal propuesta.
+      En el noreste de Dasódis se encuentra una península con forma de anillo; dicho anillo encierra
+      una bahía en cuyo interior reposa una pequeña isla con forma de atolón. Esta inusual formación
+      es Carúlea, hogar de un antiguo e igualmente inusual complejo militar que, con el tiempo, se
+      convirtió en una zona residencial
     </p>
     <p>
-      Lo más que se puede encontrar en esta península son muy pequeñas villas en las zonas más
-      alejadas de los animales. Es raro para turistas venir aquí, pero es un lugar muy llamativo
-      para los exploradores más arriesgados, dado que se habla de posibles ruinas, cavernas, frutas
-      exóticas, y minerales de gran valor. La población es muy pequeña, y prácticamente todos se
-      conocen entre sí debido a ello.
+      A lo largo de la península se encuentra el pueblo: pequeños búnkeres tipo barraca Quonset que
+      datan de los Años Anteriores y contrastan fuertemente con el verdor, la flora y los altísimos
+      pinos de la zona. Por otro lado, en la isla central se encuentra el Parque Natural Cerúleo, y
+      un castillo de la Era de Conquista: el Castillo de Koari, que fue restaurado tras su
+      destrucción y transformado en un encantador hotel turístico.
     </p>
-    <b>Habitantes:</b>
+    <p>
+      La población de Carúlea es muy reducida; todos sus habitantes se conocen entre sí, y han
+      convertido incluso las tareas cotidianas en actividades comunitarias. Las comidas se comparten
+      en las plazas de la zona residencial, y los residentes se acompañan durante las limpiezas y
+      mantenimientos del entorno. La naturaleza excepcionalmente cálida y afectuosa de sus
+      habitantes, y el vibrante paisaje singular le han dado a Carúlea fama de ser un destino
+      terapéutico y místico, propicio para la sanación y la introspección.
+    </p>
+    <p>
+      No obstante, si bien muchos turistas llegan en busca de paz, otros acuden atraídos por la
+      adrenalina que supone descubrir frutas exóticas, flora extraordinaria, especímenes peligrosos
+      y secretos ocultos en las montañas y cavernas de la península.
+    </p>
+    <p>
+      Carúlea forma parte de la ciudad de Dasódis; se puede llegar a pie o a través de la plataforma
+      de transmutación puesta en la zona residencial. Una vez allí, se debe viajar en bote hasta la
+      isla central.
+    </p>
+    <b>Puntos de interés:</b>
     <ul>
       <li
-        v-for="name in ['Eialagn Kyria', 'Teri el Vagante', 'Hermanas Merosa'].sorten()"
+        v-for="name in [
+          'Castillo de Koari',
+          'Parque Natural Cerúleo',
+          'Zona residencial',
+          'Núcleo de Carúlea',
+          'Montañas de Carúlea',
+        ].sorten()"
         :key="name"
       >
         {{ name }}
